@@ -5,7 +5,7 @@
 2. 在ChatGPT的中文Prompt的独特性进行探索和初步研究。
 
 希望通过这个小册子，中文使用者能够：
-1.更好地了解ChatGPT对Prompt的要求；
-2.熟练掌握ChatGPT等大语言模型的Prompt并在实际工作和生活中应用。
+1. 更好地了解ChatGPT对Prompt的要求；
+2. 熟练掌握ChatGPT等大语言模型的Prompt并在实际工作和生活中应用。
 
 挖了一个树洞，大家可以一起来编写。
